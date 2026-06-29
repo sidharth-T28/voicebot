@@ -15,6 +15,10 @@
   display: grid;
   place-items: center;
   padding: 32px 16px;
+  background:
+    radial-gradient(circle at top left, #ffe6f1 0, transparent 34%),
+    radial-gradient(circle at top right, #dff7ff 0, transparent 36%),
+    linear-gradient(135deg, #fff8fb, #f3fbff 48%, #fff7e8);
 }
 
 .assistant-card {
@@ -22,12 +26,12 @@
   display: grid;
   gap: 24px;
   padding: 28px;
-  border: 1px solid rgba(196, 210, 255, 0.18);
+  border: 1px solid rgba(167, 186, 218, 0.38);
   border-radius: 28px;
-  background: linear-gradient(180deg, rgba(20, 28, 48, 0.72), rgba(15, 21, 37, 0.82));
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(250, 246, 255, 0.92));
   box-shadow:
-    0 24px 80px rgba(5, 10, 22, 0.42),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    0 24px 70px rgba(148, 164, 190, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(22px);
 }
 
@@ -42,13 +46,14 @@
   font-size: 0.76rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(206, 218, 255, 0.72);
+  color: #8a8fa3;
 }
 
 .assistant-card h1,
 .mode-toggle__title {
   margin: 0;
   line-height: 1.05;
+  color: #2f3548;
 }
 
 .assistant-card h1 {
@@ -59,7 +64,7 @@
 .assistant-card__lede {
   max-width: 56ch;
   margin: 14px 0 0;
-  color: rgba(226, 233, 255, 0.78);
+  color: #6b7287;
 }
 
 .mode-toggle {
@@ -69,8 +74,9 @@
   gap: 18px;
   padding: 18px 20px;
   border-radius: 22px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(200, 214, 255, 0.16);
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(180, 196, 220, 0.42);
+  box-shadow: 0 12px 30px rgba(148, 164, 190, 0.12);
 }
 
 .mode-switch {
@@ -78,9 +84,9 @@
   gap: 8px;
   min-width: 196px;
   padding: 8px;
-  border: 1px solid rgba(198, 213, 255, 0.1);
+  border: 1px solid rgba(180, 196, 220, 0.38);
   border-radius: 999px;
-  background: rgba(12, 18, 31, 0.72);
+  background: #f3f7ff;
 }
 
 .mode-switch__option {
@@ -88,7 +94,7 @@
   padding: 12px 16px;
   border: 0;
   border-radius: 999px;
-  color: rgba(227, 235, 255, 0.72);
+  color: #6d7489;
   background: transparent;
   cursor: pointer;
   font-size: 0.92rem;
@@ -101,9 +107,9 @@
 }
 
 .mode-switch__option--active {
-  color: #06101e;
-  background: linear-gradient(135deg, #cce0ff, #86f0da);
-  box-shadow: 0 10px 24px rgba(90, 196, 182, 0.24);
+  color: #2f3548;
+  background: linear-gradient(135deg, #ffd6e7, #c9f1ff);
+  box-shadow: 0 10px 24px rgba(168, 188, 220, 0.28);
 }
 
 .quick-actions {
@@ -126,8 +132,9 @@
 
 .quick-actions__button {
   padding: 12px 16px;
-  color: #eef4ff;
-  background: rgba(255, 255, 255, 0.08);
+  color: #3b4154;
+  background: #eef7ff;
+  border: 1px solid rgba(176, 202, 230, 0.5);
 }
 
 .quick-actions__button:hover,
@@ -156,13 +163,17 @@
 
 .chat-bubble--user {
   justify-self: end;
-  background: linear-gradient(135deg, rgba(104, 140, 255, 0.3), rgba(67, 103, 226, 0.48));
+  color: #354052;
+  background: linear-gradient(135deg, #ffd6e7, #d9ecff);
+  box-shadow: 0 12px 28px rgba(183, 166, 206, 0.18);
 }
 
 .chat-bubble--assistant {
   justify-self: start;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(200, 214, 255, 0.14);
+  color: #354052;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(178, 195, 220, 0.44);
+  box-shadow: 0 10px 26px rgba(148, 164, 190, 0.12);
 }
 
 .chat-bubble--loading {
@@ -173,12 +184,13 @@
 .chat-bubble__meta,
 .assistant-card__status {
   font-size: 0.82rem;
-  color: rgba(214, 224, 255, 0.72);
+  color: #8a8fa3;
 }
 
 .chat-bubble__text {
   margin: 0;
   line-height: 1.55;
+  color: #3f4658;
 }
 
 .assistant-card__footer {
@@ -193,17 +205,21 @@
 
 .composer__field input {
   width: 100%;
-  border: 1px solid rgba(198, 213, 255, 0.18);
+  border: 1px solid rgba(178, 195, 220, 0.56);
   border-radius: 18px;
   padding: 16px 18px;
-  color: #ecf2ff;
-  background: rgba(9, 14, 26, 0.54);
+  color: #33394d;
+  background: rgba(255, 255, 255, 0.82);
   outline: none;
 }
 
+.composer__field input::placeholder {
+  color: #9aa1b5;
+}
+
 .composer__field input:focus {
-  border-color: rgba(96, 167, 255, 0.62);
-  box-shadow: 0 0 0 4px rgba(96, 167, 255, 0.12);
+  border-color: rgba(143, 190, 255, 0.88);
+  box-shadow: 0 0 0 4px rgba(143, 190, 255, 0.18);
 }
 
 .composer__actions {
@@ -219,17 +235,20 @@
 }
 
 .composer__mic {
-  color: #eef4ff;
-  background: rgba(255, 255, 255, 0.08);
+  color: #3f4658;
+  background: #fff0f7;
+  border: 1px solid rgba(238, 180, 207, 0.45);
 }
 
 .composer__mic--active {
-  background: rgba(248, 101, 125, 0.9);
+  color: #7a2135;
+  background: #ffd2df;
 }
 
 .composer__send {
-  color: #08111f;
-  background: linear-gradient(135deg, #cce0ff, #86f0da);
+  color: #2f3548;
+  background: linear-gradient(135deg, #c9f1ff, #d8f7e8);
+  box-shadow: 0 10px 24px rgba(144, 196, 208, 0.22);
 }
 
 .assistant-card__status-row {
